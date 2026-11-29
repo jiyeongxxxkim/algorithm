@@ -3,7 +3,7 @@ class Solution {
     static String[] odd;
     static String[] resultlist;
     static String target;
-    static String result;
+    static String result;  
     static int cnt;
     static int resultcnt;
     public void dfs(int depth){
