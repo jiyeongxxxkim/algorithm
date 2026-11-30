@@ -5,7 +5,7 @@ class Solution {
         }
         return -1;
     }
-    long change(String n, int idx){
+    long change(String n, int idx){  
         StringBuilder sb = new StringBuilder();
         for(int i=0;i<n.length();i++){  
             if(i==(n.length()-idx-1))sb.append("1");
