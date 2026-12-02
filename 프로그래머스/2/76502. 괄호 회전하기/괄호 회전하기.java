@@ -5,7 +5,7 @@ class Solution {
         for(int i=0;i<str.length();i++){
             char ch = str.charAt(i);
             if(ch=='('||ch=='{'||ch=='['){
-                stk.push(ch);
+                stk.push(ch); 
             }else{
                 if(stk.isEmpty())return false;  
                 char popch = stk.pop();  
