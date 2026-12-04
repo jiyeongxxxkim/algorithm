@@ -4,7 +4,7 @@ class Solution {
     boolean[] visited;
     public int bfs(int start, int skip){
         Queue<Integer> q = new LinkedList<>();
-        q.add(start);
+        q.add(start); 
         int count  = 1;
         visited[start] = true;  
         while(!q.isEmpty()){
