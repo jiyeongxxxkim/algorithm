@@ -7,7 +7,7 @@ class Solution {
         if(depth==size){
             max = Math.max(max, count);
         }
-        for(int i=0;i<size;i++){
+        for(int i=0;i<size;i++){  
             if(!visited[i]){
                 visited[i] = true;
                 if(dungeons[i][0]<=k){
