@@ -7,7 +7,7 @@ class Solution {
         q.add(start); 
         int count  = 1;
         visited[start] = true;  
-        while(!q.isEmpty()){
+        while(!q.isEmpty()){   
             int cur = q.poll();
             for(int i:graph.get(cur)){
                 if(!visited[i]&&i!=skip){
