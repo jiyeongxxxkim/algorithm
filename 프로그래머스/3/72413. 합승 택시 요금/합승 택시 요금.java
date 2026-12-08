@@ -12,7 +12,7 @@ class Solution {
         while(!q.isEmpty()){
             int cur = q.poll();
             int cost = arr[cur];
-            for(int g=1;g<=n;g++){
+            for(int g=1;g<=n;g++){  
                 if(graph[cur][g]!=0&&arr[g]>(cost+graph[cur][g])){
                     arr[g] = cost+graph[cur][g];
                     q.add(g);
