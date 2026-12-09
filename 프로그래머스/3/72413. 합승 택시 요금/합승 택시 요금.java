@@ -2,7 +2,7 @@ import java.util.*;
 class Solution {
     int[] stoi;
     int[] atoi;
-    int[] btoi;
+    int[] btoi;   
     int[][] graph;
     int n;
     void bfs(int[] arr, int start){
