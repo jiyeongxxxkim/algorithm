@@ -8,7 +8,7 @@ class Solution {
     void bfs(int[] arr, int start){
         arr[start] = 0;
         Queue<Integer> q = new LinkedList<>();
-        q.add(start);
+        q.add(start);  
         while(!q.isEmpty()){
             int cur = q.poll();
             int cost = arr[cur];
