@@ -6,7 +6,7 @@ class Solution {
             hmap.computeIfAbsent(sen, k -> new ArrayList<>()).add(sco);    
             return;
         }
-        makesen(infos, sen+infos[depth].substring(0,1), depth+1,sco);
+        makesen(infos, sen+infos[depth].substring(0,1), depth+1,sco);   
         makesen(infos, sen+"-", depth+1, sco);
         
     }
