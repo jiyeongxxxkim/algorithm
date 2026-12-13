@@ -9,7 +9,7 @@ class Solution {
             return;
         }
 
-        for(int i=start;i<order.length();i++){
+        for(int i=start;i<order.length();i++){ 
             sb.append(order.charAt(i));
             dfs(order, target, i+1);
             sb.deleteCharAt(sb.length()-1);
