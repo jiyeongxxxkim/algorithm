@@ -7,7 +7,7 @@ class Solution {
                 if(kd[x][y]){
                     if(!kdchk(x,y, kd, bo))return false;
                 }
-                if(bo[x][y]){
+                if(bo[x][y]){  
                     if(!bochk(x,y,kd,bo))return false;
                 }
             }
