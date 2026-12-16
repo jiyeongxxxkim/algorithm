@@ -7,7 +7,7 @@ class Solution {
         int n = depth.length;
         int[][] dp = new int[n+2][n+2];
         int[][] opt = new int[n+2][n+2];   
-        
+           
         for(int i=1;i<=n;i++){
             dp[i][i] = depth[i-1];
             opt[i][i] = i;
