@@ -10,7 +10,7 @@ class Solution {
            
         for(int i=1;i<=n;i++){
             dp[i][i] = depth[i-1];
-            opt[i][i] = i;
+            opt[i][i] = i;  
         }
         
         for(int len=2;len<=n;len++){
