@@ -8,7 +8,7 @@ class Solution {
     List<Integer> nodeLimits = new ArrayList<>();
     
     // 점이 도로 선분(r) 위에 있는지 판별
-    boolean isOnSegment(int px, int py, int[] r) {
+    boolean isOnSegment(int px, int py, int[] r) {   
         int x1 = r[0], y1 = r[1], x2 = r[2], y2 = r[3];
         if (x1 == x2) {
             return px == x1 && py >= y1 && py <= y2;
