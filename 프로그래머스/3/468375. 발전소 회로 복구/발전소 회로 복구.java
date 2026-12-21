@@ -8,7 +8,7 @@ class Solution {
         int[] dy = {0,1,0,-1};
         boolean[][] visited = new boolean[area.length][area[0].length];
         visited[st[0]][st[1]] = true;
-        Queue<int[]> q = new LinkedList<>();
+        Queue<int[]> q = new LinkedList<>();  
         q.add(st);
         while(!q.isEmpty()){
             int[] cur = q.poll();
