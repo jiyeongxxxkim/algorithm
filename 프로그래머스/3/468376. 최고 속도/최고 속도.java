@@ -5,7 +5,7 @@ class Solution {
     // 좌표(x, y)를 고유한 long 형태의 키로 변환하여 저장할 맵
     HashMap<Long, Integer> pointToIndex = new HashMap<>();
     List<int[]> nodes = new ArrayList<>();
-    List<Integer> nodeLimits = new ArrayList<>();
+    List<Integer> nodeLimits = new ArrayList<>();  
     
     // 점이 도로 선분(r) 위에 있는지 판별
     boolean isOnSegment(int px, int py, int[] r) {   
