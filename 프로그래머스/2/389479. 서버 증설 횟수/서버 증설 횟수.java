@@ -7,7 +7,7 @@ class Solution {
             q.add(0);
         }
         int curserver = 0;
-        int player = 0;
+        int player = 0;  
         for(int i=0;i<24;i++){
             curserver -= q.poll();
             player = players[i];
