@@ -5,7 +5,7 @@ class Solution {
         int answer = 0;
         for(int i=0;i<k;i++){
             q.add(0);
-        }
+        }   
         int curserver = 0;
         int player = 0;  
         for(int i=0;i<24;i++){
