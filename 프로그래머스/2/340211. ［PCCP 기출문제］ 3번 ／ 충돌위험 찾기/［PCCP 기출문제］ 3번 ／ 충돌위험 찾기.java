@@ -9,7 +9,7 @@ class Solution {
         for(int i=0;i<routes.length;i++){
             course[i] = new ArrayList<>();
             int start = routes[i][0]-1;
-            int cr = points[start][0];   
+            int cr = points[start][0];     
             int cc = points[start][1];
             course[i].add(new int[]{cr, cc});
             
